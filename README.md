@@ -38,3 +38,4 @@ bike-rental/
 ├── docs/              # Doxygen output
 └── main.cpp           # Program entry point
 
+---
