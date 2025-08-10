@@ -1,0 +1,7 @@
+# executables and notes
+
+*.o
+*.out
+*.exe
+*.dat
+*.txt
